@@ -26,9 +26,9 @@ def create_backup(source_dir=None, backup_base_dir=None, verbose=False):
     
     # Set default paths if not provided
     if source_dir is None:
-        source_dir = '/home/simon/Documents'
+        source_dir = '/home/simon/Documents/writing'
     if backup_base_dir is None:
-        backup_base_dir = '/home/simon/backup'
+        backup_base_dir = '/home/simon/backups'
     
     # Create backup directory if it doesn't exist
     try:
@@ -93,11 +93,11 @@ def create_backup(source_dir=None, backup_base_dir=None, verbose=False):
 
 def main():
     """Main function with command line argument parsing"""
-    parser = argparse.ArgumentParser(description='Create a compressed backup of Documents directory')
-    parser.add_argument('-s', '--source', default='/home/simon/Documents',
-                        help='Source directory to backup (default: /home/simon/Documents)')
-    parser.add_argument('-d', '--destination', default='/home/simon/backup',
-                        help='Destination directory for backup (default: /home/simon/backup)')
+    parser = argparse.ArgumentParser(description='Create a compressed backup of Documents/writing directory')
+    parser.add_argument('-s', '--source', default='/home/simon/Documents/writing',
+                        help='Source directory to backup (default: /home/simon/Documents/writing)')
+    parser.add_argument('-d', '--destination', default='/home/simon/backups',
+                        help='Destination directory for backup (default: /home/simon/backups)')
     parser.add_argument('-v', '--verbose', action='store_true',
                         help='Show verbose output')
     
